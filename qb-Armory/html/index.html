@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Police Shop</title>
+
+    <link rel="stylesheet" href="./style.css">
+    <!-- Font Awesome Pro -->
+    <link rel="stylesheet" href="https://kit-pro.fontawesome.com/releases/v6.5.0/css/pro.min.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+
+<body>
+    <div class="container">
+        <div class="wrapper">
+
+            <!-- زر الإغلاق -->
+            <div class="exit-btn" id="exit-btn">
+                <i class="fa-solid fa-xmark"></i>
+            </div>
+
+            <div class="content-row">
+                <!-- العمود اليسار: الهيدر + المتجر -->
+                <div class="shop-left">
+                    <div class="navbar">
+                        <div class="navbar-top">
+                            <div class="title-block">
+                                <div class="title-row">
+                                    <div class="shield-icon">
+                                        <i class="fa-solid fa-shield"></i>
+                                    </div>
+                                    <span class="text-resturantn">POLICE SHOP</span>
+                                </div>
+                                <span class="text-resturantn s2">LIST OF ALL AVAILABLE ITEMS</span>
+                            </div>
+                        </div>
+
+                        <!-- البحث + الفلاتر -->
+                        <div class="navbar-bottom">
+                            <div class="search-block">
+                                <input class="ind o-search" placeholder="Search" type="text" dir="auto">
+                                <i id="search-icon" class="fa-solid fa-magnifying-glass"></i>
+                            </div>
+
+                            <div class="filter-bar">
+                                <div class="filter-btn active" data-cat="all" title="All">
+                                    <i class="fa-solid fa-list"></i>
+                                </div>
+                                <div class="filter-btn" data-cat="gun" title="Guns">
+                                    <i class="fa-solid fa-gun"></i>
+                                </div>
+                                <div class="filter-btn" data-cat="taser" title="Taser">
+                                    <i class="fa-solid fa-bolt"></i>
+                                </div>
+                                <div class="filter-btn" data-cat="melee" title="Melee">
+                                    <i class="fa-solid fa-person-rifle"></i>
+                                </div>
+                                <div class="filter-btn" data-cat="other" title="Other">
+                                    <i class="fa-solid fa-box"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- شبكة العناصر -->
+                    <div class="app-store">
+                        <!-- تتعبّى من app.js -->
+                    </div>
+                </div>
+
+                <!-- العمود اليمين: السلة -->
+                <div class="cart-right">
+                    <div class="cart-header">
+                        <span class="cart-title">CART</span>
+                        <span class="cart-count">0 items</span>
+                    </div>
+
+                    <div class="app-right">
+                        <!-- عناصر السلة من app.js -->
+                    </div>
+
+                    <div class="pay-block">
+                        <div class="box-cash cash" title="Pay cash">
+                            <i class="icon1 fa-solid fa-money-bill-wave"></i>
+                        </div>
+                        <div class="box-cash bank" title="Pay from bank">
+                            <i class="icon1 fa-solid fa-building-columns"></i>
+                        </div>
+                        <span class="text-total">Total : 0$</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="./app.js"></script>
+</body>
+
+</html>
